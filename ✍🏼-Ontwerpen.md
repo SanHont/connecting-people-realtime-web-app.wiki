@@ -33,6 +33,6 @@ Ook hebben we nog gewerkt aan een formulier waarbij je nieuwe spelers kan toevoe
 Na de afgelopen meeting kregen we als feedback dat het misschien beter zou zijn als we de spelers onder elkaar zouden zetten inplaats van naast elkaar in 3 rijen. Hier hebben we dus een nieuw ontwerp voor gemaakt en die kan je hier aan de linker kant zien, en aan de rechter kant zie je het ontwerp al een stukje gebouwd in de website zelf:
 
 <img src="https://github.com/SanHont/connecting-people-realtime-web-app/assets/112860052/37d503b7-fc28-4adf-9c91-8bf5c8e86d92" width="25%">
-<img src="https://github.com/SanHont/connecting-people-realtime-web-app/assets/112860052/1771575e-fdb9-4351-b1d2-a7bdebef2d1b" width="65%">
+<img src="https://github.com/SanHont/connecting-people-realtime-web-app/assets/112860052/1771575e-fdb9-4351-b1d2-a7bdebef2d1b" width="70%">
 
 ***
