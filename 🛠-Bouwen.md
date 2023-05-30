@@ -30,6 +30,7 @@ Nieuwe:
 }
 ```
 Oude:
+```css
 .card-player {
   position: relative;
   display: flex;
@@ -41,6 +42,7 @@ Oude:
   height: 50px;
   margin: 0.5rem;
 }
+```
 
 Het was een snelle oplossing maar wel met een groot effect, omdat het er nu anders uit ziet.
 
