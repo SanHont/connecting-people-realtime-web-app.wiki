@@ -12,6 +12,7 @@ Van deze punten hebben wij issues gemaakt en deze in het projectboard gezet.
 
 ***
 
+## Player Card
 
 Het eerste waar wij mee begonnen zijn is de speles cards aan te passen, dit was redelijk snel gedaan. Sander heeft gezorgd voor een ontwerp en Tim heeft uiteindelijk de nieuwe card gemaakt met de juiste css:
 
@@ -45,6 +46,10 @@ Oude:
 ```
 
 Het was een snelle oplossing maar wel met een groot effect, omdat het er nu anders uit ziet.
+
+
+***
+
 
 
 
