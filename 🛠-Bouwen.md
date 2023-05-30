@@ -50,6 +50,18 @@ Het was een snelle oplossing maar wel met een groot effect, omdat het er nu ande
 
 ***
 
+## Bullets counting
+
+De volgende issue was om bij spelers die meerdere goals, assists etc hadden die op te laten lopen met cijfertjes inplaats van meer bullets. Dit is uiteindelijk gelukt met de length property. Dit is op deze manier opgebouwd:
+
+```js 
+ <% let goals =  data2.scoredPoints.filter(stats => stats.scoredBy === players.playerId).length %>
+ <% if (goals > 0) { %>
+   <div class="score-bullet"> <%- goals %></div>
+ <% } else { %>
+   <div class="score-bullet-no"></div>
+ <% } %>
+```
 
 
 
