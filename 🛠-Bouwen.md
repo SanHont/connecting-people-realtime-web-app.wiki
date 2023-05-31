@@ -63,5 +63,78 @@ De volgende issue was om bij spelers die meerdere goals, assists etc hadden die 
  <% } %>
 ```
 
+***
 
+## Socket
+
+Om socket te installeren heb ik `npm install socket.io` gedaan, hierdoor wordt dit toegevoegd aan de pakkage json. Ook in de head van html heb ik socket toegevoegd om client-side socket te gebruiken.
+
+```html
+ <script src="/socket.io/socket.io.js"></script>
+```
+
+Ik (Tim) heb een form aangemaakt om de score in te vullen:
+
+```html
+      <form id="scoreForm">
+        <legend>
+          <input type="number"  min="0" max="1" name="hometeam" placeholder="hometeam" autocomplete="off" >
+        </legend>
+        <legend>
+          <input type="number"  min="0" max="1" name="pretendteam" placeholder="pretendteam" autocomplete="off" >
+        </legend>
+        <input type="submit" name="" id="" autocomplete="off">
+      </form>
+```
+
+Ik zorg met client-side javascript dat de nieuwe score zichtbaar is op de website:
+
+```js 
+form.addEventListener("submit", function (event) {
+  event.preventDefault(); // Prevent form submission from reloading the page
+
+  const homeScore = document.querySelector('input[name="hometeam"]').value;
+  const awayScore = document.querySelector('input[name="pretendteam"]').value;
+
+  console.log(homeScore);
+
+  // Send the updated scores to the server via Socket.IO
+  socket.emit("updateScore", { homeScore, awayScore });
+});
+
+socket.on("scoreUpdated", function (data) {
+  const homeScoreDisplay = document.getElementById("homeScoreDisplay");
+  const awayScoreDisplay = document.getElementById("awayScoreDisplay");
+
+  // Update the score display elements
+  homeScoreDisplay.textContent = data.homeScore;
+  awayScoreDisplay.textContent = data.awayScore;
+});
+```
+
+En daarbij heb ik server side javascript voor het updaten naar alle clients:
+
+```js 
+ioServer.on("connection", (client) => {
+  console.log(`user ${client.id} connected`);
+  
+  client.on("disconnect", () => {
+    console.log("User disconnected");
+  });
+  
+  client.on("updateScore", function (data) {
+    // Update the scores here
+    const homeScoreChange = parseInt(data.homeScore);
+    const awayScoreChange = parseInt(data.awayScore);
+    let homeScore = 0;
+    let awayScore = 0;
+
+    homeScore += homeScoreChange;
+    awayScore += awayScoreChange;
+
+    // Broadcast the updated scores to all connected clients
+    client.emit("scoreUpdated", { homeScore, awayScore });
+  });
+});
+```
 
