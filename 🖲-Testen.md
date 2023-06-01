@@ -14,3 +14,6 @@ Eigenlijk best zonde maar wel goed dat ik er nu achter kom dan op een later mome
 ```
 
 Deze zaten niet meer in de index.js en daardoor kreeg ik de error. Het is zonde dat ik het niet kon testen maar ik heb er wel van geleerd dat ik vaker een test moet doen voordat je denkt dat het goed is. Gelukkig heb ik de error gevonden en is het opgelost.
+
+> ![MicrosoftTeams-image](https://github.com/SanHont/connecting-people-realtime-web-app/assets/62908209/2c9900d6-bb16-47ee-b71d-626b60815faa)
+
