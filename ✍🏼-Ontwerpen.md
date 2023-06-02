@@ -36,3 +36,8 @@ Na de afgelopen meeting kregen we als feedback dat het misschien beter zou zijn 
 <img src="https://github.com/SanHont/connecting-people-realtime-web-app/assets/112860052/1771575e-fdb9-4351-b1d2-a7bdebef2d1b" width="70%">
 
 ***
+
+## Ui stats
+
+![IMG_2122 groot](https://github.com/SanHont/connecting-people-realtime-web-app/assets/62908209/eb0b0d22-6538-4c25-8e45-b6807640dc34)
+
